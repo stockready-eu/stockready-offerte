@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:30:00+01:00",
+ "updated": "2026-12-30T13:58:15+01:00",
  "offers": [
   {
    "code": "ST-TEST-0001",
@@ -34,6 +34,53 @@
    "photos": [
     "offers/ST-TEST-0001/1.jpg"
    ]
+  },
+  {
+   "code": "ST-TEST-0002",
+   "status": "inviata",
+   "publish": true,
+   "category": "audio",
+   "marca": "Cervanta",
+   "ean": "",
+   "cond": "nuovo",
+   "it": {
+    "title": "Auricolari wireless a stock",
+    "modello": "i17 Wireless Earphones",
+    "b": [
+     "Bluetooth 5.3 · display batteria",
+     "Comandi touch · custodia 400 mAh",
+     "Musica 5-7 h, x3 con la custodia",
+     "Confezione originale"
+    ]
+   },
+   "en": {
+    "title": "Wireless earbuds stock",
+    "modello": "i17 Wireless Earphones",
+    "b": [
+     "Bluetooth 5.3 · battery display",
+     "Touch controls · 400 mAh case",
+     "5-7 h music, x3 with the case",
+     "Original retail box"
+    ]
+   },
+   "qty": 540,
+   "unit": "pz",
+   "qnote": "",
+   "moq": null,
+   "qcustom": "Take all? Contattaci",
+   "price": 7.5,
+   "old": null,
+   "basis": "iva",
+   "where": "Merce fisica in Italia",
+   "whereEn": "Goods physically in Italy",
+   "created": "2026-12-30T13:58:15+01:00",
+   "updated": "2026-12-30T13:58:15+01:00",
+   "photos": [
+    "offers/ST-TEST-0002/1.jpg",
+    "offers/ST-TEST-0002/2.jpg",
+    "offers/ST-TEST-0002/3.jpg"
+   ],
+   "photosRev": 1
   }
  ]
 }
