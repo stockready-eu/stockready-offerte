@@ -1,0 +1,218 @@
+{
+ "audio/cervanta/i17": [
+  {
+   "file": "1-reale.jpg",
+   "fonte": "reale",
+   "px": [
+    990,
+    860
+   ]
+  },
+  {
+   "file": "2-reale.jpg",
+   "fonte": "reale",
+   "px": [
+    980,
+    950
+   ]
+  },
+  {
+   "file": "3-scatola-reale.jpg",
+   "fonte": "reale",
+   "px": [
+    860,
+    935
+   ]
+  }
+ ],
+ "informatica/lenovo/ideapad-slim-3x-15q7x11": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    760,
+    674
+   ]
+  }
+ ],
+ "informatica/lenovo/ideapad-slim-3i-15iwc11": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    597,
+    683
+   ]
+  }
+ ],
+ "casa/amazon/echo-dot-5-gen": [
+  {
+   "file": "1-antracite.jpg",
+   "fonte": "web",
+   "px": [
+    628,
+    632
+   ]
+  },
+  {
+   "file": "2-blu.jpg",
+   "fonte": "web",
+   "px": [
+    634,
+    640
+   ]
+  }
+ ],
+ "informatica/apple/macbook-pro-14-m5": [
+  {
+   "file": "1-nero-siderale.jpg",
+   "fonte": "web",
+   "px": [
+    726,
+    448
+   ]
+  },
+  {
+   "file": "2-argento.jpg",
+   "fonte": "web",
+   "px": [
+    698,
+    439
+   ]
+  }
+ ],
+ "informatica/apple/imac-24": [
+  {
+   "file": "1-blu.jpg",
+   "fonte": "web",
+   "px": [
+    615,
+    578
+   ]
+  },
+  {
+   "file": "2-rosa.jpg",
+   "fonte": "web",
+   "px": [
+    760,
+    766
+   ]
+  },
+  {
+   "file": "3-verde.jpg",
+   "fonte": "web",
+   "px": [
+    610,
+    571
+   ]
+  },
+  {
+   "file": "4-argento.jpg",
+   "fonte": "web",
+   "px": [
+    636,
+    539
+   ]
+  }
+ ],
+ "casa/ardes/ar1pabfc-energa": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    617,
+    461
+   ]
+  }
+ ],
+ "gaming/razer/kaira-playstation": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    760,
+    766
+   ]
+  }
+ ],
+ "altro/rexel/style-plus-2101944eu": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    584,
+    766
+   ]
+  }
+ ],
+ "casa/ardes/argrill01-grillamo": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    568,
+    379
+   ]
+  }
+ ],
+ "casa/midea/mf-tn35d2": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    582,
+    748
+   ]
+  }
+ ],
+ "casa/princess/182020-xl": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    760,
+    766
+   ]
+  }
+ ],
+ "casa/honeywell/hpa830we4": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    367,
+    706
+   ]
+  }
+ ],
+ "casa/ardes/ar4p17-stone": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    445,
+    555
+   ]
+  }
+ ],
+ "altro/grifema/gb1001": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    760,
+    766
+   ]
+  }
+ ],
+ "casa/ardes/nebulo-ar8u10": [
+  {
+   "file": "1.jpg",
+   "fonte": "web",
+   "px": [
+    494,
+    672
+   ]
+  }
+ ]
+}
