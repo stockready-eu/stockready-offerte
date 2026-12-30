@@ -1,0 +1,39 @@
+{
+ "updated": "2026-12-30T13:30:00+01:00",
+ "offers": [
+  {
+   "code": "ST-TEST-0001",
+   "status": "inviata",
+   "publish": false,
+   "category": "altro",
+   "marca": "Test",
+   "cond": "nuovo",
+   "it": {
+    "title": "Offerta di prova",
+    "modello": "Solo test, non pubblicata",
+    "b": [
+     "Prova sincronizzazione"
+    ]
+   },
+   "en": {
+    "title": "Test offer",
+    "modello": "Test only, not published",
+    "b": [
+     "Sync test"
+    ]
+   },
+   "qty": 1,
+   "unit": "pz",
+   "qnote": "",
+   "price": null,
+   "basis": "iva",
+   "where": "",
+   "whereEn": "",
+   "created": "2026-12-30T13:30:00+01:00",
+   "updated": "2026-12-30T13:30:00+01:00",
+   "photos": [
+    "offers/ST-TEST-0001/1.jpg"
+   ]
+  }
+ ]
+}
